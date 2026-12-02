@@ -32,3 +32,10 @@ api_version = "2026-04"
 
 [auth]
 redirect_urls = [ ]
+
+# Krævet af Shopify fra december 2026 for apps med en temaudvidelse.
+# Temaudvidelsen (preorder-knap) kalder kun butikkens eget domæne. Det er
+# tak-siden (kilde-tak) og kundekontoen (preorder-annuller), der kalder Base44.
+# Shopify-domæner og appens forside i admin skal ikke stå her.
+[network_access]
+allowed_sources = ["https://lala-order-flow.base44.app"]
